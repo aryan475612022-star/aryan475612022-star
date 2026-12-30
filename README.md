@@ -63,9 +63,10 @@ Building strong foundations in Machine Learning, DSA, and AI/backend systems fro
 | ⬇️ | ⬇️ |
 | **Deployment** & Reliability | **Competitive** Problem Solving |
 
-Currently
-🛠️ Working on projects — turning core ML, RAG, and backend concepts into real builds (coming soon!)
-📚 Deepening statistical & optimization intuition
-💻 Grinding C++ DSA patterns for upcoming internship cycles
+### Currently
 
-Learning by building. Building by experimenting.
+- **Building:** Turning core ML, RAG, and backend concepts into end-to-end projects
+- **Learning:** Deepening statistical and optimization intuition from first principles
+- **Practicing:** Pattern-based DSA in C++ for upcoming internship cycles
+
+> *Learning by building, building by experimenting.*
