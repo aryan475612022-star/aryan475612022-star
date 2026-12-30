@@ -2,16 +2,18 @@
 
 # Hi, I'm Aryan 👋
 
-**ChemE @ IIT Kharagpur '29 · AI/ML & Systems Builder**
+**ChemE @ IIT Kharagpur '29** · AI/ML & Systems Builder
 
-*Building strong foundations in Machine Learning, DSA, and AI/backend systems from first principles.*
+Building strong foundations in Machine Learning, DSA, and AI/backend systems from first principles.
 
-[![IIT Kharagpur](https://img.shields.io/badge/IIT%20Kharagpur-ChemE%20'29-003366?style=for-the-badge)](https://www.iitkgp.ac.in/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]https://www.linkedin.com/in/aryan-singh-533251287/
-[![LeetCode](https://img.shields.io/badge/LeetCode-DSA%20Log-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)]https://leetcode.com/u/AryanSingh5466/
-[![Email](https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)] aryansarthak1000@gmail.com
+<br />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryan-singh-533251287/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-DSA%20Log-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/AryanSingh5466/)
+[![Email](https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryansarthak1000@gmail.com)
 
 </div>
+
 
 ---
 
